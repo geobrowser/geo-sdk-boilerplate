@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/nikgraf/projects/hypergraph/geo-sdk-boilerplate log --oneline -20)",
+      "Bash(git -C /Users/nikgraf/projects/hypergraph/geo-sdk-boilerplate show 2a809fe --name-only)",
+      "Bash(npm info:*)",
+      "Bash(gh release view:*)"
+    ]
+  }
+}
